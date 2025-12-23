@@ -1,0 +1,58 @@
+body {
+    padding-top: 86px;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    background-color: #1ABC9C;
+    border-radius: 0.5rem;
+}
+
+.home img {
+    width: 250px;
+}
+
+.home {
+    background-color: #1ABC9C;
+}
+
+.line {
+    height: 4px;
+    width: 80px;
+    background-color: white;
+}
+
+.navbar {
+    background-color: #2C3E50;
+}
+
+.bgs {
+    background-color: #2C3E50 !important;
+}
+
+.colo {
+    color: #2C3E50 !important;
+}
+
+.colorA {
+    color: #1ABC9C;
+}
+
+.about {
+    background-color: #1ABC9C;
+}
+
+/* .image img{
+    object-fit: cover;
+    width: 100%;
+
+} */
+ .layer {
+    background-color: #1abc9ce6;
+    opacity: 0;
+    cursor: pointer;
+    transition: .6s opacity;
+}
+.layer:hover {
+    opacity: 1;
+}
